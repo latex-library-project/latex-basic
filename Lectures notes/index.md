@@ -8,13 +8,9 @@ Văn bản thông thường.
 
 + Xuống dòng văn bản
 
-Chương và chỉ mục
-
-+ Tạo mục lục
-
 ### Văn ban thông thường: 
 
-Hello LaTeX 
+Hello world !
 
 Viết văn bản là ngôn ngữ tiếng Việt hoặc các ngôn ngữ khác trong LaTeX
 
@@ -24,7 +20,9 @@ Văn bản có màu
 
 Căn chỉnh văn bản (trái (mặc định), phải, giữa).
 
-Khoảng cách các từ, đoạn văn bản. 
+Thụt lề đoạn văn. 
+
+Khoảng cách các từ, các đoạn trong văn bản. 
 
 Danh sách (có/ko thứ tự)
 
@@ -34,7 +32,9 @@ Viết công thức toán học
 
 ### Chèn: 
 
-Hình ảnh
+Chương và chỉ mục
+
+Hình ảnh (có sẵn, Tikz)
 
 Bảng 
 
